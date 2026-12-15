@@ -1,0 +1,3 @@
+-keep class com.badlogic.gdx.** { *; }
+-keep class com.omar.boyandnimo.** { *; }
+-dontwarn com.badlogic.gdx.**
